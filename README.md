@@ -1,6 +1,6 @@
 # Awesome-Embedded-Business-Financing
 
-# Top Embedded Business Financing Ecosystem
+## Top Embedded Business Financing Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Revenue-Based Financing, Merchant Cash Advances & Self-Hosted Lending Platforms*  
