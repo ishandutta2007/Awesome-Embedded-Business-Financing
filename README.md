@@ -22,35 +22,18 @@ Contributions welcome! Open an PR to add/update entries. Keep descriptions factu
 
 ## SaaS/Hosted Platforms
 
-- **[Stripe Capital](https://stripe.com/capital)**  
-  **Embedded financing natively integrated into Stripe's payment platform.** Offers revenue-based advances and loans to eligible Stripe businesses, with automatic repayment through a percentage of daily sales. Positioned for platforms already on Stripe wanting seamless capital access without a separate lending integration.
-
-- **[Shopify Capital](https://www.shopify.com/capital)**  
-  **Merchant cash advances for Shopify store owners.** Offers upfront capital repaid automatically through a percentage of daily Shopify sales. Positioned for e-commerce businesses wanting fast, non-dilutive funding tied to their store performance.
-
-- **[Square Loans](https://squareup.com/loans)**  
-  **Revenue-based financing for Square sellers.** Offers loans repaid automatically through a percentage of daily card sales. Positioned for brick-and-mortar and online businesses using Square's payment ecosystem.
-
-- **[PayPal Working Capital](https://www.paypal.com/workingcapital)**  
-  **Business loans for PayPal merchants.** Repaid automatically through a percentage of daily PayPal sales. Positioned for businesses already processing payments through PayPal.
-
-- **[Pipe](https://pipe.com/)**  
-  **Revenue-based financing for SaaS and subscription businesses.** Offers upfront capital repaid through a fixed percentage of future monthly recurring revenue. Positioned for SaaS companies wanting non-dilutive growth capital without equity dilution.
-
-- **[Clearco](https://clearco.com/)**  
-  **Revenue-based financing for e-commerce and SaaS.** Offers capital repaid through a percentage of future revenue. Positioned for digital businesses wanting fast funding without traditional collateral.
-
-- **[Wayflyer](https://wayflyer.com/)**  
-  **Revenue-based financing for e-commerce brands.** Offers upfront capital for inventory and marketing, repaid through a percentage of future sales. Positioned for direct-to-consumer brands wanting growth capital.
-
-- **[Fundbox](https://fundbox.com/)**  
-  **Business loans and lines of credit for small businesses.** Offers fast capital with flexible repayment. Positioned for SMBs needing working capital without lengthy bank underwriting.
-
-- **[Parafin](https://parafin.com/)**  
-  **Embedded capital infrastructure for platforms.** Offers revenue-based financing as an API for marketplaces, payment processors, and SaaS platforms. Positioned for platforms wanting to offer capital to their merchants without building a lending engine.
-
-- **[Liberis](https://liberis.com/)**  
-  **Embedded finance platform for merchants.** Offers revenue-based financing through partnerships with payment processors and platforms. Positioned for platforms wanting to embed capital as a value-added service.
+| Product | Description | Pricing (Starting Tier / Fee) | Free Tier / Trial Limits |
+| --- | --- | --- | --- |
+| **[Stripe Capital](https://stripe.com/capital)** | **Embedded financing natively integrated into Stripe's payment platform.** Offers revenue-based advances and loans to eligible Stripe businesses, with automatic repayment through a percentage of daily sales. | Flat fee starting around **9%–15%+** of the borrowed amount (no origination, late, or early repayment fees); repaid via a fixed percentage of daily sales. | No free trial for Capital; 0-day trial (funding fee applies upon acceptance; eligibility requires ~3+ months of Stripe processing history). |
+| **[Shopify Capital](https://www.shopify.com/capital)** | **Merchant cash advances for Shopify store owners.** Offers upfront capital repaid automatically through a percentage of daily Shopify sales. | Flat fixed fee (e.g., ~**13%** or custom factor rate) or monthly flat fee, repaid via a fixed percentage of daily sales. | No free trial for Capital; 0-day trial (invitation-only after ~90+ days of Shopify sales; Shopify store software itself has a 3-day free trial). |
+| **[Square Loans](https://squareup.com/loans)** | **Revenue-based financing for Square sellers.** Offers loans repaid automatically through a percentage of daily card sales. | Flat fee typically ranging **10%–16%** of the borrowed principal (no interest or late fees); repaid via daily card sales over up to 18 months. | No free trial for Loans; 0-day trial (invitation-only for Square sellers; Square POS software has a free-forever basic tier and 30-day trial for Plus/Premium). |
+| **[PayPal Working Capital](https://www.paypal.com/workingcapital)** | **Business loans for PayPal merchants.** Repaid automatically through a percentage of daily PayPal sales. | One-time fixed fee based on sales volume and chosen repayment percentage (10%–30% of daily PayPal sales; no interest or late fees). | No free trial for Working Capital; 0-day trial (no application fee; fee applies only when an advance is accepted). |
+| **[Pipe](https://pipe.com/)** | **Revenue-based financing for SaaS and subscription businesses.** Offers upfront capital repaid through a fixed percentage of future monthly recurring revenue. | Dynamic trading/discount rate on future recurring revenue (no monthly SaaS subscription fee; rate determined by live metrics and market auction). | No free trial; 0-day trial (free to connect billing/accounting integrations and view funding offers; fee applies only upon trading contracts). |
+| **[Clearco](https://clearco.com/)** | **Revenue-based financing for e-commerce and SaaS.** Offers capital repaid through a percentage of future revenue. | Flat fee starting from **3.5%–12.5%** of the funded amount over 4–12 month terms (no application fees, equity dilution, or personal guarantees). | No free trial; 0-day trial (free to connect sales/bank accounts and check funding capacity; fee applies only upon accepting an advance). |
+| **[Wayflyer](https://wayflyer.com/)** | **Revenue-based financing for e-commerce brands.** Offers upfront capital for inventory and marketing, repaid through a percentage of future sales. | Flat fixed fee starting from **2%–15%** (typically **6%–12%**) of the funded amount (no application, origination, or prepayment fees). | No free trial for financing; 0-day trial (includes free-forever e-commerce & marketing analytics dashboard upon connecting store/ad accounts). |
+| **[Fundbox](https://fundbox.com/)** | **Business loans and lines of credit for small businesses.** Offers fast capital with flexible repayment. | Flat fee starting at **4.66%** for 12-week plans (or **8.99%+** for 24-week plans); optional **Fundbox Plus** membership at **$99/month**. | No free trial; 0-day trial (free to apply with a soft credit pull; fees apply only when drawing funds). |
+| **[Parafin](https://parafin.com/)** | **Embedded capital infrastructure for platforms.** Offers revenue-based financing as an API for marketplaces, payment processors, and SaaS platforms. | Flat capital fee typically around **10%–15%** of the advance amount (no application fees or compounding interest); repaid via daily sales percentage. | No free trial; 0-day trial (embedded natively in partner dashboards; merchants pay nothing to view offers). |
+| **[Liberis](https://liberis.com/)** | **Embedded finance platform for merchants.** Offers revenue-based financing through partnerships with payment processors and platforms. | Factor rate starting from **1.1x–1.5x** (flat fixed fee agreed upfront, no compounding interest or early repayment penalties). | No free trial; 0-day trial (embedded via payment processor partners; fee applies only upon accepting funding). |
 
 ## Open-Source GitHub Projects
 
